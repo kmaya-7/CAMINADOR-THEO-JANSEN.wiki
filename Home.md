@@ -17,6 +17,12 @@ El sistema combina dos motorreductores, un módulo puente H **L298N** y una plac
 
 ---
 
+## Prototipo Oktopus_RC
+
+![Vista del prototipo Oktopus_RC](https://github.com/kmaya-7/CAMINADOR-THEO-JANSEN/blob/main/Evidenciaa/impresion_3D/20261216_004137.jpeg?raw=true)
+
+![Detalle del caminador Oktopus_RC](https://github.com/kmaya-7/CAMINADOR-THEO-JANSEN/blob/main/Evidenciaa/impresion_3D/20261216_004018.jpeg?raw=true)
+
 ## Palabras clave
 
 * Caminador Theo Jansen
